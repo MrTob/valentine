@@ -2,7 +2,7 @@
 
 A cute, interactive Valentine's Day website where the "No" button runs away! Perfect for sending to your special someone.
 
-**[Live Demo →](https://YOUR-USERNAME.github.io/valentine/)**
+**[Live Demo →](https://mrtob.github.io/valentine/)**
 
 ## ✨ Features
 
